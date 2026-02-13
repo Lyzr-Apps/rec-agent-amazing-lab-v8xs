@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "product_recommendation_agent": {
+      "agent_id": "698f198491f31b6dcaa14343",
+      "name": "Product Recommendation Agent",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "698f196a869797813b07eb15"
+    }
+  },
+  "rag_ids": {
+    "product_catalog": "698f196a869797813b07eb15"
+  }
+}

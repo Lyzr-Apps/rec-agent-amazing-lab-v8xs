@@ -1,0 +1,24 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "summary": "string",
+    "recommendations": [
+      {
+        "productName": "string",
+        "tier": "string (Economy|Standard|Premium|Bundle)",
+        "price": "number",
+        "currency": "string",
+        "description": "string",
+        "keyFeatures": ["string"],
+        "bundleSavings": "number|null",
+        "crossSellSuggestion": "string|null",
+        "matchScore": "number (0-100)",
+        "category": "string"
+      }
+    ],
+    "followUpQuestion": "string|null"
+  }
+}

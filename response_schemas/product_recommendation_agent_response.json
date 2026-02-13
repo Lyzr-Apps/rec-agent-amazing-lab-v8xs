@@ -1,0 +1,48 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "698f198491f31b6dcaa14343",
+  "description": "Analyzes customer preferences, budget constraints, and browsing context to recommend relevant services, packages, bundles, and cross-sell opportunities from the product catalog. Handles tier comparisons and personalized suggestions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "recommendations": [
+      {
+        "productName": "string",
+        "tier": "string",
+        "price": "number",
+        "currency": "string",
+        "description": "string",
+        "keyFeatures": [
+          "string"
+        ],
+        "bundleSavings": "string",
+        "crossSellSuggestion": "string",
+        "matchScore": "number",
+        "category": "string"
+      }
+    ],
+    "followUpQuestion": "string"
+  },
+  "example_response": {
+    "summary": "A brief conversational summary of the recommendations",
+    "recommendations": [
+      {
+        "productName": "sample string",
+        "tier": "Economy, Standard, Premium, or Bundle",
+        "price": 0,
+        "currency": "sample string",
+        "description": "sample string",
+        "keyFeatures": [
+          "sample string"
+        ],
+        "bundleSavings": "sample",
+        "crossSellSuggestion": "sample",
+        "matchScore": 0,
+        "category": "sample string"
+      }
+    ],
+    "followUpQuestion": "sample"
+  }
+}
